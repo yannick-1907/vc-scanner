@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:52:39.052478+00:00",
+  "updated_at": "2026-12-08T23:06:58.181779+00:00",
   "count": 22,
   "vcs": [
     {
@@ -911,6 +911,16 @@
   ],
   "jobs": [
     {
+      "id": "careerpage:bfb825a78d88",
+      "title": "Visiting Analyst (Scientific Background)Munich, Germany24.12.2026Read more",
+      "location": "Munich",
+      "url": "https://www.worldfund.vc/jobs/visiting-analyst",
+      "department": "",
+      "vc": "World Fund",
+      "vc_website": "https://www.worldfund.vc/career",
+      "first_seen": "2026-12-08T23:06:58.181779+00:00"
+    },
+    {
       "id": "getro:jobs.firstmomentum.vc:100971107",
       "title": "Platform Associate (m/f/d): Talent, Growth, Content & AI Workflows",
       "location": "Berlin, Germany, Germany, Europe",
@@ -935,7 +945,7 @@
       "title": "Junior Analyst:in Life Science & Chemie",
       "location": "Bonn",
       "url": "https://htgf.jobs.personio.de/job/2875103",
-      "department": "Komitee 2",
+      "department": "Young Talents",
       "vc": "High-Tech Gründerfonds (HTGF)",
       "vc_website": "https://www.htgf.de/careers",
       "first_seen": "2026-11-04T19:22:30.452414+00:00"
@@ -949,16 +959,6 @@
       "vc": "Ananda Impact Ventures",
       "vc_website": "https://ananda.vc",
       "first_seen": "2026-10-28T12:08:52.234135+00:00"
-    },
-    {
-      "id": "careerpage:d8e84592511d",
-      "title": "Visiting Analyst (Scientific Background)Munich, Germany05.12.2026Read more",
-      "location": "Munich",
-      "url": "https://www.worldfund.vc/jobs/visiting-analyst",
-      "department": "",
-      "vc": "World Fund",
-      "vc_website": "https://www.worldfund.vc/career",
-      "first_seen": "2026-10-27T15:07:49.814135+00:00"
     },
     {
       "id": "personio:leapartners:2623998",
