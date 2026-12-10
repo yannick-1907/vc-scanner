@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T02:25:09.994667+00:00",
-  "count": 22,
+  "updated_at": "2026-12-10T17:43:33.699938+00:00",
+  "count": 23,
   "vcs": [
     {
       "name": "1745 Ventures",
@@ -910,6 +910,16 @@
     }
   ],
   "jobs": [
+    {
+      "id": "ashby:firstround:94baee06-f147-40a3-adec-caa9b4b2ce54",
+      "title": "Associate Recruiter",
+      "location": "Remote (US)",
+      "url": "https://jobs.ashbyhq.com/firstround/94baee06-f147-40a3-adec-caa9b4b2ce54",
+      "department": "Operating Team",
+      "vc": "First Round Capital",
+      "vc_website": "https://www.firstround.com",
+      "first_seen": "2026-12-10T17:43:33.699938+00:00"
+    },
     {
       "id": "careerpage:bfb825a78d88",
       "title": "Visiting Analyst (Scientific Background)Munich, Germany24.12.2026Read more",
