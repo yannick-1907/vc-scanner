@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T18:32:50.912888+00:00",
+  "updated_at": "2026-12-15T15:16:26.538676+00:00",
   "count": 24,
   "vcs": [
     {
@@ -1051,16 +1051,6 @@
       "first_seen": "2026-09-18T22:40:31.782284+00:00"
     },
     {
-      "id": "getro:careers.cmont.com:50378535",
-      "title": "Visiting Analyst - Venture Capital",
-      "location": "Munich, Germany, Upper Bavaria, Germany, Bavaria, Germany, Germany, Europe",
-      "url": "https://careers.cmont.com/companies/capmont-technology/jobs/50378535-visiting-analyst-venture-capital",
-      "department": "",
-      "vc": "Capmont Technology",
-      "vc_website": "https://careers.cmont.com/companies/capmont-technology#content",
-      "first_seen": "2026-09-18T22:40:31.782284+00:00"
-    },
-    {
       "id": "careerpage:188226389bdc",
       "title": "Investment Analyst (f/m/d)",
       "location": "Köln",
@@ -1068,6 +1058,16 @@
       "department": "",
       "vc": "capnamic Ventures",
       "vc_website": "https://capnamic.com/jobs",
+      "first_seen": "2026-09-18T22:40:31.782284+00:00"
+    },
+    {
+      "id": "getro:careers.cmont.com:50378535",
+      "title": "Visiting Analyst - Venture Capital",
+      "location": "Munich, Germany, Upper Bavaria, Germany, Bavaria, Germany, Germany, Europe",
+      "url": "https://careers.cmont.com/companies/capmont-technology/jobs/50378535-visiting-analyst-venture-capital",
+      "department": "",
+      "vc": "Capmont Technology",
+      "vc_website": "https://careers.cmont.com/companies/capmont-technology#content",
       "first_seen": "2026-09-18T22:40:31.782284+00:00"
     },
     {
@@ -1152,5 +1152,10 @@
     }
   ],
   "errors": [],
-  "empty_runs": {}
+  "empty_runs": {
+    "Capmont Technology": 1,
+    "First Momentum": 1,
+    "Merantix Capital": 1,
+    "UVC Partners": 1
+  }
 }
