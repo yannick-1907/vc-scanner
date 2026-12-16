@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T08:22:38.238167+00:00",
-  "count": 24,
+  "updated_at": "2026-12-16T19:16:56.065171+00:00",
+  "count": 23,
   "vcs": [
     {
       "name": "1745 Ventures",
@@ -959,16 +959,6 @@
       "vc": "capnamic Ventures",
       "vc_website": "https://capnamic.com/jobs",
       "first_seen": "2026-11-05T19:29:56.345802+00:00"
-    },
-    {
-      "id": "personio:htgf:2875103",
-      "title": "Junior Analyst:in Life Science & Chemie",
-      "location": "Bonn",
-      "url": "https://htgf.jobs.personio.de/job/2875103",
-      "department": "Young Talents",
-      "vc": "High-Tech Gründerfonds (HTGF)",
-      "vc_website": "https://www.htgf.de/careers",
-      "first_seen": "2026-11-04T19:22:30.452414+00:00"
     },
     {
       "id": "recruitee:anandaventuresgmbh:1716890",
